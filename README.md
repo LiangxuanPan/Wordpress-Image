@@ -1,2 +1,2 @@
 # Wordpress-Image
-存放wordpress图片
+存放Blog图片
